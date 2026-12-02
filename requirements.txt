@@ -1,0 +1,17 @@
+langchain
+langchain_community
+langchain-openai
+langchain-huggingface
+python-dotenv
+langchain-groq
+langchain-google-genai
+langgraph
+langsmith
+ipython
+langchain-community 
+pypdf
+fontTools
+langchain-text-splitters
+torch
+sentence-transformers
+faiss-cpu
