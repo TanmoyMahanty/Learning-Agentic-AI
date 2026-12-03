@@ -25,6 +25,7 @@ dependencies = [
     "langsmith>=0.10.15",
     "pypdf>=6.18.1",
     "pypdfium2>=5.13.0",
+    "pytest>=9.2.0",
     "python-dotenv>=1.2.2",
     "sentence-transformers>=6.0.1",
     "streamlit>=1.64.0",
